@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "cuda": true,
+  "num_threads": 1,
+  "data_files": {
+    "Int15": "data/aeroquant_demo_500.pkl",
+    "Int30": "data/aeroquant_demo_int30_500.pkl",
+    "Int60": "data/aeroquant_demo_int60_500.pkl",
+    "Int90": "data/aeroquant_demo_int90_500.pkl",
+    "Ins15": "data/aeroquant_demo_ins15_500.pkl",
+    "Ins30": "data/aeroquant_demo_ins30_500.pkl",
+    "Ins60": "data/aeroquant_demo_ins60_500.pkl",
+    "Ins90": "data/aeroquant_demo_ins90_500.pkl"
+  },
+  "logdir": "checkpoints",
+  "checkpoint_name": "best_model.pt",
+  "model": {
+    "hidden_dim": 128,
+    "group_dim": 32,
+    "num_heads": 4,
+    "dropout": 0.1,
+    "num_spline_pieces": 6,
+    "region_residual_init": 0.1
+  },
+  "batch_size": 64,
+  "epochs": 100,
+  "patience": 12,
+  "lr_patience": 3,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "point_loss_weight": 0.5,
+  "grad_clip": 1.0,
+  "crps_nodes": 32,
+  "quantiles": [
+    0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50,
+    0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95
+  ]
+}
